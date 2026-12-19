@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Rateio</string>
+    <string name="titulo_app">Rateio da conta</string>
+    <string name="subtitulo_app">Cadastre quem participa, registre as despesas e veja quanto cabe a cada pessoa.</string>
+    <string name="cadastrar_pessoas">Cadastrar pessoas</string>
+    <string name="lancar_despesas">Lançar despesas</string>
+    <string name="ver_rateio">Ver rateio</string>
+
+    <string name="titulo_cadastro">Cadastrar pessoa</string>
+    <string name="nome_pessoa">Nome da pessoa</string>
+    <string name="cadastrar">Cadastrar</string>
+    <string name="voltar">Voltar ao menu</string>
+    <string name="nome_obrigatorio">Informe o nome da pessoa.</string>
+    <string name="pessoa_cadastrada">Pessoa adicionada ao rateio.</string>
+    <string name="pessoa_ja_cadastrada">Essa pessoa já participa do rateio.</string>
+
+    <string name="titulo_despesa">Lançar despesa</string>
+    <string name="descricao_despesa">Despesas compartilhadas são divididas entre todos. Despesas individuais ficam com a pessoa selecionada.</string>
+    <string name="valor_despesa">Valor da despesa (R$)</string>
+    <string name="despesa_compartilhada">Despesa Compartilhada</string>
+    <string name="quem_paga">Quem Paga</string>
+    <string name="selecione_quem_paga">Selecione quem paga</string>
+    <string name="adicionar_despesa">Adicionar Despesa</string>
+    <string name="valor_invalido">Informe um valor maior que zero.</string>
+    <string name="selecione_pagador">Selecione quem pagou esta despesa.</string>
+    <string name="despesa_adicionada">Despesa adicionada.</string>
+    <string name="erro_salvar_despesa">Não foi possível salvar a despesa.</string>
+
+    <string name="titulo_rateio">Rateio da conta</string>
+    <string name="resumo_rateio">Total da conta: %1$s\nDespesas compartilhadas: %2$s\nParte compartilhada por pessoa: %3$s</string>
+    <string name="resumo_sem_pessoas">Total da conta: %1$s</string>
+    <string name="cadastre_pessoas_para_ratear">Cadastre pessoas para calcular o rateio.</string>
+    <string name="nenhuma_despesa">Ainda não há despesas. Os valores por pessoa estão em R$ 0,00.</string>
+    <string name="valor_a_pagar">Valor a pagar: %1$s</string>
+</resources>
